@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Propose Day Special 💍❤️</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      height: 100%;
+    }
+
+    body {
+      min-height: 100vh;
+      background: #05000b;
+      color: white;
+      position: relative;
+      overflow-x: hidden;
+      overflow-y: auto;
+    }
+
+    /* Premium Animated Glow Background */
+    .bg-glow {
+      position: fixed;
+      inset: 0;
+      background:
+        radial-gradient(circle at 20% 20%, rgba(255, 120, 200, 0.25), transparent 55%),
+        radial-gradient(circle at 80% 55%, rgba(255, 0, 128, 0.30), transparent 60%),
+        radial-gradient(circle at 50% 90%, rgba(255, 255, 255, 0.18), transparent 55%);
+      filter: blur(80px);
+      z-index: -1;
+      animation: glowMove 6s ease-in-out infinite alternate;
+    }
+
+    @keyframes glowMove {
+      0% { transform: scale(1); }
+      100% { transform: scale(1.25); }
+    }
+
+    /* Floating Sparkles */
+    .sparkle {
+      position: fixed;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.85);
+      filter: blur(1px);
+      animation: sparkleFloat 5s linear infinite;
+      opacity: 0.7;
+      z-index: -1;
+    }
+
+    @keyframes sparkleFloat {
+      0% {
+        transform: translateY(0) scale(0.8);
+        opacity: 0;
+      }
+      20% { opacity: 1; }
+      100% {
+        transform: translateY(-120vh) scale(1.6);
+        opacity: 0;
+      }
+    }
+
+    /* Wrapper */
+    .wrapper {
+      min-height: 100vh;
+      width: 100%;
+      padding: 22px 15px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    /* Card */
+    .card {
+      width: 100%;
+      max-width: 720px;
+      padding: 34px 24px;
+      border-radius: 34px;
+      background: rgba(255, 255, 255, 0.12);
+      backdrop-filter: blur(20px);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      box-shadow: 0 25px 85px rgba(0, 0, 0, 0.72);
+      text-align: center;
+      animation: fadeIn 0.8s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* Extra glowing border */
+    .card::before {
+      content: "";
+      position: absolute;
+      inset: -2px;
+      border-radius: 36px;
+      background: linear-gradient(135deg, rgba(255, 60, 160, 0.35), rgba(255, 255, 255, 0.15), rgba(255, 0, 120, 0.25));
+      filter: blur(18px);
+      z-index: -1;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(35px); }
+      to { opacity: 1; transform: translateY(0px); }
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    /* 1:1 Image Crop (Instagram Style) */
+    .media-box {
+      width: 100%;
+      max-width: 420px;
+      aspect-ratio: 1 / 1;
+      margin: 0 auto 20px auto;
+      border-radius: 26px;
+      overflow: hidden;
+      box-shadow: 0 18px 55px rgba(0, 0, 0, 0.65);
+      border: 2px solid rgba(255, 255, 255, 0.12);
+      position: relative;
+    }
+
+    .media-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+
+    /* Title */
+    .title {
+      font-family: "Great Vibes", cursive;
+      font-size: 3.2rem;
+      color: white;
+      text-shadow: 0 0 25px rgba(255, 150, 210, 0.95);
+      margin-bottom: 10px;
+    }
+
+    /* Lines */
+    .line {
+      font-size: 1.1rem;
+      line-height: 1.9;
+      color: rgba(255, 255, 255, 0.92);
+      padding: 10px 0;
+      font-weight: 500;
+    }
+
+    /* Highlight word like HEART */
+    .highlight {
+      font-weight: 800;
+      padding: 3px 10px;
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.20);
+      color: white;
+      text-shadow: 0 0 12px rgba(255, 150, 220, 0.95);
+      box-shadow: 0 0 18px rgba(255, 90, 180, 0.35);
+      display: inline-block;
+      animation: glowPulse 2.2s ease-in-out infinite;
+    }
+
+    @keyframes glowPulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.05); }
+      100% { transform: scale(1); }
+    }
+
+    /* Buttons */
+    .btn-area {
+      margin-top: 18px;
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    button {
+      border: none;
+      padding: 14px 22px;
+      border-radius: 18px;
+      font-size: 1rem;
+      font-weight: 800;
+      cursor: pointer;
+      transition: 0.25s ease;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.55);
+      width: auto;
+      max-width: 100%;
+    }
+
+    .btn-pink {
+      background: linear-gradient(135deg, #ff3b7b, #ff7cc7);
+      color: white;
+    }
+
+    .btn-white {
+      background: linear-gradient(135deg, #ffffff, #ffb6d5);
+      color: #2c0018;
+    }
+
+    button:hover {
+      transform: translateY(-4px) scale(1.04);
+      box-shadow: 0 18px 45px rgba(255, 60, 160, 0.35);
+    }
+
+    .footer {
+      margin-top: 18px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: rgba(255, 255, 255, 0.85);
+    }
+
+    /* Mobile */
+    @media(max-width: 480px) {
+      .title { font-size: 2.6rem; }
+      .line { font-size: 1rem; }
+      .card { padding: 26px 18px; }
+      button { width: 100%; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="bg-glow"></div>
+
+  <div class="wrapper">
+
+    <!-- PAGE 1 -->
+    <div class="card" id="s1">
+      <div class="title">Hey My Love ❤️</div>
+      <div class="media-box"><img src="images/1.jpg" alt="1"></div>
+      <div class="line">
+        Today I want to tell you something... <br>
+        something from my <span class="highlight">heart</span> 🥺❤️
+      </div>
+      <div class="btn-area">
+        <button class="btn-pink" onclick="nextSection(2)">Continue ➝</button>
+      </div>
+    </div>
+
+    <!-- PAGE 2 -->
+    <div class="card hidden" id="s2">
+      <div class="media-box"><img src="images/2.jpg" alt="2"></div>
+      <div class="line">
+        You are my favorite <span class="highlight">feeling</span> 💖 <br>
+        and my most beautiful habit 🫶
+      </div>
+      <div class="btn-area">
+        <button class="btn-pink" onclick="nextSection(3)">Continue ➝</button>
+      </div>
+    </div>
+
+    <!-- PAGE 3 -->
+    <div class="card hidden" id="s3">
+      <div class="media-box"><img src="images/3.jpg" alt="3"></div>
+      <div class="line">
+        You made my life more <span class="highlight">colorful</span> 🌸 <br>
+        just by existing in it ❤️
+      </div>
+      <div class="btn-area">
+        <button class="btn-pink" onclick="nextSection(4)">Continue ➝</button>
+      </div>
+    </div>
+
+    <!-- PAGE 4 -->
+    <div class="card hidden" id="s4">
+      <div class="media-box"><img src="images/4.jpg" alt="4"></div>
+      <div class="line">
+        Every time I see you... <br>
+        my soul feels <span class="highlight">safe</span> 🥺💖
+      </div>
+      <div class="btn-area">
+        <button class="btn-pink" onclick="nextSection(5)">Continue ➝</button>
+      </div>
+    </div>
+
+    <!-- PAGE 5 -->
+    <div class="card hidden" id="s5">
+      <div class="media-box"><img src="images/5.jpg" alt="5"></div>
+      <div class="line">
+        You are my <span class="highlight">peace</span> 🕊️ <br>
+        the calm inside my chaos ❤️
+      </div>
+      <div class="btn-area">
+        <button class="btn-pink" onclick="nextSection(6)">Continue ➝</button>
+      </div>
+    </div>
+
+    <!-- PAGE 6 -->
+    <div class="card hidden" id="s6">
+      <div class="media-box"><img src="images/6.jpg" alt="6"></div>
+      <div class="line">
+        I don’t need anything else... <br>
+        just your <span class="highlight">love</span> 💕
+      </div>
+      <div class="btn-area">
+        <button class="btn-pink" onclick="nextSection(7)">Continue ➝</button>
+      </div>
+    </div>
+
+    <!-- PAGE 7 -->
+    <div class="card hidden" id="s7">
+      <div class="media-box"><img src="images/7.jpg" alt="7"></div>
+      <div class="line">
+        You are my favorite <span class="highlight">destination</span> 🌙 <br>
+        no matter where life takes me...
+      </div>
+      <div class="btn-area">
+        <button class="btn-pink" onclick="nextSection(8)">Continue ➝</button>
+      </div>
+    </div>
+
+    <!-- PAGE 8 -->
+    <div class="card hidden" id="s8">
+      <div class="media-box"><img src="images/8.jpg" alt="8"></div>
+      <div class="line">
+        Your smile is my <span class="highlight">magic</span> ✨ <br>
+        it fixes everything inside me ❤️
+      </div>
+      <div class="btn-area">
+        <button class="btn-pink" onclick="nextSection(9)">Continue ➝</button>
+      </div>
+    </div>
+
+    <!-- PAGE 9 -->
+    <div class="card hidden" id="s9">
+      <div class="media-box"><img src="images/9.jpg" alt="9"></div>
+      <div class="line">
+        You are my <span class="highlight">dream</span> 💫 <br>
+        the one I never want to wake up from...
+      </div>
+      <div class="btn-area">
+        <button class="btn-pink" onclick="nextSection(10)">Continue ➝</button>
+      </div>
+    </div>
+
+    <!-- PAGE 10 -->
+    <div class="card hidden" id="s10">
+      <div class="media-box"><img src="images/10.jpg" alt="10"></div>
+      <div class="line">
+        I love you more than words... <br>
+        more than my <span class="highlight">life</span> ❤️🌍
+      </div>
+      <div class="btn-area">
+        <button class="btn-pink" onclick="nextSection(11)">Continue ➝</button>
+      </div>
+    </div>
+
+    <!-- PAGE 11 -->
+    <div class="card hidden" id="s11">
+      <div class="media-box"><img src="images/11.jpg" alt="11"></div>
+      <div class="line">
+        And today... I want to ask you something... <br>
+        something <span class="highlight">special</span> 💍✨
+      </div>
+      <div class="btn-area">
+        <button class="btn-pink" onclick="nextSection(12)">Continue ➝</button>
+      </div>
+    </div>
+
+    <!-- PAGE 12 -->
+    <div class="card hidden" id="s12">
+      <div class="media-box"><img src="images/12.jpg" alt="12"></div>
+      <div class="title">Will You Be Mine? 💍❤️</div>
+
+      <div class="line">
+        Not just for today... <br>
+        but for every <span class="highlight">tomorrow</span> 🥺❤️ <br><br>
+        Will you stay with me forever?
+      </div>
+
+      <div class="btn-area">
+        <button class="btn-pink" onclick="nextSection(13)">YES ❤️</button>
+        <button class="btn-white" onclick="noAnswer()">No 😔</button>
+      </div>
+
+      <div class="footer" id="noMsg"></div>
+    </div>
+
+    <!-- PAGE 13 -->
+    <div class="card hidden" id="s13">
+      <div class="media-box"><img src="images/13.jpg" alt="13"></div>
+      <div class="title">Are You Sure? 🥺</div>
+      <div class="line">
+        Because my <span class="highlight">world</span> is you ❤️
+      </div>
+
+      <div class="btn-area">
+        <button class="btn-pink" onclick="nextSection(14)">Yes I'm Sure ❤️</button>
+      </div>
+    </div>
+
+    <!-- PAGE 14 -->
+    <div class="card hidden" id="s14">
+      <div class="media-box"><img src="images/14.jpg" alt="14"></div>
+      <div class="title">100% Sure? 🥺💖</div>
+      <div class="line">
+        If you say yes... <br>
+        I’ll give you my <span class="highlight">forever</span> 🤍
+      </div>
+
+      <div class="btn-area">
+        <button class="btn-pink" onclick="nextSection(15)">YES 100% ❤️</button>
+      </div>
+    </div>
+
+    <!-- PAGE 15 -->
+    <div class="card hidden" id="s15">
+      <div class="media-box"><img src="images/15.jpg" alt="15"></div>
+      <div class="title">She Said YES 😭❤️</div>
+      <div class="line">
+        You just made my heart <span class="highlight">complete</span> 🥺💖 <br><br>
+        I promise to love you every single day ❤️✨
+      </div>
+
+      <div class="btn-area">
+        <button class="btn-white" onclick="nextSection(16)">Continue 💍</button>
+      </div>
+    </div>
+
+    <!-- PAGE 16 FINAL -->
+    <div class="card hidden" id="s16">
+      <div class="media-box"><img src="images/16.jpg" alt="16"></div>
+
+      <div class="title">Happy Propose Day 💍❤️</div>
+
+      <div class="line">
+        My love... <br><br>
+        You are my <span class="highlight">everything</span> ❤️ <br><br>
+        I want to hold your hand forever, <br>
+        and keep choosing you every day 🫶✨ <br><br>
+        <span class="highlight">I Love You</span> ❤️
+      </div>
+
+      <div class="footer">
+        Made with love 💕 by <b>Booboo</b>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    function nextSection(num) {
+      for (let i = 1; i <= 16; i++) {
+        const sec = document.getElementById("s" + i);
+        if (sec) sec.classList.add("hidden");
+      }
+
+      document.getElementById("s" + num).classList.remove("hidden");
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function noAnswer() {
+      document.getElementById("noMsg").innerHTML =
+        "No is not allowed 😭💔<br>Please say YES my love 🥺❤️";
+    }
+
+    // sparkles generator
+    function createSparkle() {
+      const s = document.createElement("div");
+      s.classList.add("sparkle");
+      s.style.left = Math.random() * 100 + "vw";
+      s.style.top = (100 + Math.random() * 30) + "vh";
+      s.style.animationDuration = (3 + Math.random() * 5) + "s";
+      s.style.opacity = (0.4 + Math.random() * 0.6);
+
+      document.body.appendChild(s);
+
+      setTimeout(() => {
+        s.remove();
+      }, 7000);
+    }
+
+    setInterval(createSparkle, 200);
+  </script>
+
+</body>
+</html>
